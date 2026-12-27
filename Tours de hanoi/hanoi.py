@@ -1,7 +1,7 @@
 import tkinter as tk
 
 
-# fenetre -------------------------
+# fenetre 
 
 fenetre = tk.Tk()
 fenetre.title("Tour de Hanoi - 4 disques")
@@ -10,9 +10,7 @@ fenetre.geometry("800x500")
 canvas = tk.Canvas(fenetre, width=800, height=500)
 canvas.pack()
 
-
-# initialisation des tours
-# -------------------------
+#on met les tours
 
 tours = {
     "A": [4, 3, 2, 1],
@@ -27,8 +25,7 @@ positions = {
 }
 
 
-# Dessiner les tours
-# -------------------------
+
 
 for x in positions.values():
     canvas.create_rectangle(
@@ -36,10 +33,6 @@ for x in positions.values():
         x + 5, 400,
         fill="black"
     )
-
-
-# afficher les disques
-# -------------------------
 
 def afficher_disques():
 
@@ -64,8 +57,6 @@ def afficher_disques():
             )
 
 
-# Déplacer un disque
-# -------------------------
 
 def deplacer(depart, arrivee):
 
@@ -109,10 +100,6 @@ def hanoi(n, depart, arrivee, intermediaire):
 
 
 afficher_disques()
-
-
-# ouvrir la fenetre 
-# -------------------------
 
 fenetre.after(
     1000,
